@@ -1,0 +1,28 @@
+# JavaScript dependencies
+node_modules/
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Generated test results
+reports/
+summary.json
+raw-data.json
+test_report.xml
+
+# Logs
+*.log
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
